@@ -17,14 +17,19 @@ claude plugin marketplace add ilabs-software/ilabs-claude-plugin
 claude plugin install academy@ilabs
 ```
 
-Claude Code asks for two settings when the plugin is enabled:
+Claude Code asks for one setting when the plugin is enabled:
 
 | Setting | What to enter |
 |---|---|
-| `mcp_token` | Your token from iLabs Academy: Admin → Settings → Connect Claude → Generate token. It starts with `ila_mcp_` and is shown once. Stored in secure storage, not in a settings file. |
 | `app_url` | Leave the default (`https://new3.innovationlabsacademy.ro`) for production. Use `http://localhost:3000` when working on the app locally. |
 
-Change them later with `claude plugin configure academy@ilabs`, then start a new session.
+Change it later with `claude plugin configure academy@ilabs`, then start a new session.
+
+## Connect
+
+No token to copy. The first time, in Claude Code: `/mcp` → `ilabs` → **Authenticate**. Your browser opens iLabs Academy; sign in with your admin account and press **Allow**. Claude Code keeps the connection from then on. It shows up under Admin → Settings → Connect Claude as "Claude Code (connected)", where you can revoke it.
+
+Production and local are separate connections: switching `app_url` means authenticating once more, with your account on that platform.
 
 Added the `ilabs` server by hand before (`claude mcp add … ilabs …`)? Remove it with `claude mcp remove ilabs`, so Claude does not see the same tools twice.
 

@@ -11,12 +11,12 @@ description: Publish into iLabs Academy through the `ilabs` MCP server. Turn a C
 
 Done when `get_authoring_guide` answers.
 
-The `ilabs` server comes with this plugin. Its tools are missing or answer 401? Give the admin these steps and stop until it answers:
+The `ilabs` server comes with this plugin and signs in with OAuth. Its tools are missing, or it shows "needs authentication"? Give the admin these steps and stop until it answers:
 
-1. Admin → Settings → Connect Claude → generate a token (shown once).
-2. In a terminal: `claude plugin configure academy@ilabs`, set `mcp_token` to that token (and `app_url` to `http://localhost:3000` when working on the app locally; production is the default), then start a new session.
+1. `/mcp` → `ilabs` → Authenticate. A browser page on iLabs Academy opens: sign in as an admin and press Allow.
+2. Wrong platform (production vs local)? `claude plugin configure academy@ilabs`, set `app_url`, start a new session, and authenticate again.
 
-The token goes into the plugin's settings only, never into the chat. An `ilabs` server the admin once added by hand with `claude mcp add` duplicates the plugin's; `claude mcp remove ilabs` removes it.
+An `ilabs` server the admin once added by hand with `claude mcp add` duplicates the plugin's; `claude mcp remove ilabs` removes it.
 
 ## 2. Read the guide
 

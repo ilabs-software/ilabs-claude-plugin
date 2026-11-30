@@ -1,20 +1,15 @@
 {
   "name": "academy",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Author iLabs Academy Journeys from Claude Code: connects the ilabs MCP server and adds the skills to publish new Artifacts and port existing claude.ai artifacts.",
-  "author": { "name": "iLabs Software" },
+  "author": {
+    "name": "iLabs Software"
+  },
   "userConfig": {
-    "mcp_token": {
-      "type": "string",
-      "title": "iLabs MCP token",
-      "description": "Your personal token, from iLabs Academy: Admin → Settings → Connect Claude → Generate token. It starts with ila_mcp_ and is shown once.",
-      "sensitive": true,
-      "required": true
-    },
     "app_url": {
       "type": "string",
       "title": "iLabs Academy address",
-      "description": "Where the platform runs. Keep the default for production; use http://localhost:3000 when working on the app locally.",
+      "description": "Which platform Claude connects to: https://new3.innovationlabsacademy.ro (production, the default) or http://localhost:3000 when working on the app locally. Sign-in happens in the browser the first time.",
       "default": "https://new3.innovationlabsacademy.ro"
     }
   }
