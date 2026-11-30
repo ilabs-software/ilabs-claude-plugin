@@ -1,5 +1,5 @@
 {
-  "name": "ilabs",
+  "name": "academy",
   "version": "0.1.0",
   "description": "Author iLabs Academy Journeys from Claude Code: connects the ilabs MCP server and adds the skills to publish new Artifacts and port existing claude.ai artifacts.",
   "author": { "name": "iLabs Software" },

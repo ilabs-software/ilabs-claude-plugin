@@ -1,5 +1,5 @@
 ---
-name: ilabs-port-artifact
+name: port-artifact
 description: Port an existing Claude artifact into iLabs Academy. Rewire its download links, hand-in instructions and help links to the platform's actions, upload the files behind the links as Context, and create its Assignments. Use for "port this artifact", "move this artifact to the platform", "re-port after I edited it".
 ---
 
@@ -7,7 +7,7 @@ description: Port an existing Claude artifact into iLabs Academy. Rewire its dow
 
 The artifact already exists and already works, with its own download links and its own way of handing work in. Porting changes only that wiring so it talks to the platform. The design, copy and interactions stay as they are.
 
-Rules for HTML, Context, Assignments, gates and limits come from `get_authoring_guide`; it wins over this skill. Publishing something new: use `ilabs-publish-artifact`. Connect the `ilabs` MCP server as described there.
+Rules for HTML, Context, Assignments, gates and limits come from `get_authoring_guide`; it wins over this skill. Publishing something new: use `publish-artifact`. Connect the `ilabs` MCP server as described there.
 
 ## 1. Get the HTML
 
