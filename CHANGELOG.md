@@ -6,6 +6,10 @@ Versions are the `version` in `plugins/academy/.claude-plugin/plugin.json`; each
 - **minor** (0.x.0): settings or the way Claude connects change; reinstall or reconfigure may be needed
 - **1.0.0**: handed to admins as stable
 
+## 0.2.1
+
+- Docs: in `/mcp` the server is listed as `plugin:academy:ilabs` (Claude Code's name for a plugin's server), not `ilabs`.
+
 ## 0.2.0
 
 - Sign in with OAuth: `/mcp` → `ilabs` → Authenticate, then Allow on iLabs Academy. No token to copy.

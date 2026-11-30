@@ -13,7 +13,7 @@ Done when `get_authoring_guide` answers.
 
 The `ilabs` server comes with this plugin and signs in with OAuth. Its tools are missing, or it shows "needs authentication"? Give the admin these steps and stop until it answers:
 
-1. `/mcp` → `ilabs` → Authenticate. A browser page on iLabs Academy opens: sign in as an admin and press Allow.
+1. `/mcp` → `plugin:academy:ilabs` (under Plugin MCPs) → Authenticate. A browser page on iLabs Academy opens: sign in as an admin and press Allow.
 2. Wrong platform (production vs local)? `claude plugin configure academy@ilabs`, set `app_url`, start a new session, and authenticate again.
 
 An `ilabs` server the admin once added by hand with `claude mcp add` duplicates the plugin's; `claude mcp remove ilabs` removes it.

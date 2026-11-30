@@ -27,7 +27,7 @@ Change it later with `claude plugin configure academy@ilabs`, then start a new s
 
 ## Connect
 
-No token to copy. The first time, in Claude Code: `/mcp` → `ilabs` → **Authenticate**. Your browser opens iLabs Academy; sign in with your admin account and press **Allow**. Claude Code keeps the connection from then on. It shows up under Admin → Settings → Connect Claude as "Claude Code (connected)", where you can revoke it.
+No token to copy. The first time, in Claude Code: `/mcp` → `plugin:academy:ilabs` (under **Plugin MCPs**) → **Authenticate**. Claude Code names every server a plugin brings `plugin:<plugin>:<server>`, so this is the `ilabs` server of the `academy` plugin. Your browser opens iLabs Academy; sign in with your admin account and press **Allow**. Claude Code keeps the connection from then on. It shows up under Admin → Settings → Connect Claude as "Claude Code (connected)", where you can revoke it.
 
 Production and local are separate connections: switching `app_url` means authenticating once more, with your account on that platform.
 
