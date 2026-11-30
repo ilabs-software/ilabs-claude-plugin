@@ -49,4 +49,4 @@ claude plugin update academy@ilabs
 
 ## Changing the skills
 
-The skills live in `plugins/academy/skills/`. The rules they follow (HTML, Context, Assignments, limits) come from the server's `get_authoring_guide`, which ships with the app; change rules there, and workflow here. Bump `version` in `plugins/academy/.claude-plugin/plugin.json` with every change, so `claude plugin update` picks it up.
+The skills live in `plugins/academy/skills/`. The rules they follow (HTML, Context, Assignments, limits) come from the server's `get_authoring_guide`, which ships with the app; change rules there, and workflow here. Bump `version` in `plugins/academy/.claude-plugin/plugin.json` with every change, so `claude plugin update` picks it up, add a line to `CHANGELOG.md`, and tag the release with `claude plugin tag plugins/academy`.
